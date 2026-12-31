@@ -1,0 +1,74 @@
+{
+  "$schema": "https://schema.tauri.app/config/2",
+  "productName": "WhaRust",
+  "version": "0.7.2",
+  "identifier": "com.diegomatute.wharust",
+  "build": {
+    "frontendDist": "../settings-ui"
+  },
+  "app": {
+    "withGlobalTauri": true,
+    "windows": [],
+    "security": {
+      "csp": "default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data:; connect-src ipc: http://ipc.localhost"
+    }
+  },
+  "plugins": {
+    "deep-link": {
+      "desktop": {
+        "name": "WhatsApp link",
+        "schemes": [
+          "whatsapp"
+        ]
+      }
+    }
+  },
+  "bundle": {
+    "active": true,
+    "targets": [
+      "deb",
+      "rpm",
+      "appimage",
+      "app",
+      "dmg",
+      "nsis",
+      "msi"
+    ],
+    "resources": {
+      "../LICENSE": "LICENSE"
+    },
+    "macOS": {
+      "minimumSystemVersion": "12.1"
+    },
+    "linux": {
+      "deb": {
+        "files": {
+          "/usr/share/polkit-1/actions/com.diegomatute.wharust.policy": "resources/com.diegomatute.wharust.policy"
+        }
+      },
+      "rpm": {
+        "files": {
+          "/usr/share/polkit-1/actions/com.diegomatute.wharust.policy": "resources/com.diegomatute.wharust.policy"
+        }
+      }
+    },
+    "icon": [
+      "icons/32x32.png",
+      "icons/128x128.png",
+      "icons/128x128@2x.png",
+      "icons/icon.icns",
+      "icons/icon.ico"
+    ],
+    "windows": {
+      "nsis": {
+        "languages": [
+          "English",
+          "PortugueseBR"
+        ],
+        "installMode": "currentUser",
+        "startMenuFolder": "WhaRust",
+        "template": "windows/installer.nsi"
+      }
+    }
+  }
+}

@@ -1,0 +1,14 @@
+[Desktop Entry]
+Version=1.0
+Type=Application
+Name=WhaRust
+Comment=Lightweight unofficial WhatsApp Web client
+Icon=io.github.diegomatute.WhaRust
+Exec=wharust %u
+Terminal=false
+MimeType=x-scheme-handler/whatsapp;
+Categories=Network;InstantMessaging;
+Keywords=WhatsApp;WhatsApp Web;chat;messaging;multi-account;
+StartupWMClass=wharust
+X-GNOME-UsesNotifications=true
+X-Flatpak=io.github.diegomatute.WhaRust
