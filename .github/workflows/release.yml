@@ -2,8 +2,7 @@ name: release
 
 # Windows only: pushing a version tag (v1.2.3) builds the .msi and the NSIS .exe
 # installers and publishes them as a GitHub release, with SHA256SUMS for the
-# in-app updater. The Linux, macOS and Flatpak jobs of the original project were
-# removed; the code for those systems is still compiled by check.yml.
+# in-app updater. The code for Linux and macOS is still compiled by check.yml.
 on:
   push:
     tags: ["v*"]
