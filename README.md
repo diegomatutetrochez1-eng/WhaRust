@@ -30,6 +30,7 @@
 - [Privacidad](#privacidad)
 - [Limitaciones](#limitaciones)
 - [Desarrollo](#desarrollo)
+- [Contribuidores y tecnologías](#contribuidores-y-tecnologías)
 - [Licencia](#licencia)
 
 ## Funciones
@@ -161,9 +162,19 @@ cargo tauri build    # genera el .exe y los instaladores
 
 [CLAUDE.md](CLAUDE.md) explica la arquitectura y [CONTRIBUTING.md](CONTRIBUTING.md) las comprobaciones que debe pasar cada cambio.
 
-## Autor
+## Contribuidores y tecnologías
 
-**[diegomatutetrochez1-eng](https://github.com/diegomatutetrochez1-eng)**
+**Autor:** [diegomatutetrochez1-eng](https://github.com/diegomatutetrochez1-eng)
+
+| Con la ayuda de | Para qué |
+|---|---|
+| [Claude](https://claude.com/claude-code) | Programación asistida por IA, pruebas y documentación |
+| [Rust](https://www.rust-lang.org/) | Núcleo de la aplicación |
+| [Tauri v2](https://tauri.app/) | Ventanas, bandeja del sistema e instaladores |
+| [WebView2](https://developer.microsoft.com/microsoft-edge/webview2/) | Motor que muestra WhatsApp Web en Windows |
+| JavaScript, HTML y CSS | Ajustes, temas y funciones dentro de la página |
+| [NSIS](https://nsis.sourceforge.io/) y [WiX](https://wixtoolset.org/) | Instaladores `.exe` y `.msi` |
+| [GitHub Actions](https://github.com/features/actions) | Compilación y pruebas en Windows, Linux y macOS |
 
 ## Licencia
 
